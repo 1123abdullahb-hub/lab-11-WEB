@@ -1,0 +1,19 @@
+
+> api-optimization-lab@0.1.0 build
+> react-scripts build
+
+Creating an optimized production build...
+Failed to compile.
+
+TypeError: Cannot read properties of undefined (reading 'assets')
+  - index.js:1398 
+    [api-optimization-lab]/[html-webpack-plugin]/index.js:1398:38
+  
+  - task_queues:105 process.processTicksAndRejections
+    node:internal/process/task_queues:105:5
+  
+  - async Promise.all
+  
+  - async Promise.all
+
+
